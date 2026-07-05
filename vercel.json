@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "app/api/render/route.js": {
+      "maxDuration": 60,
+      "memory": 3009
+    },
+    "app/api/script/route.js": {
+      "maxDuration": 30
+    },
+    "app/api/voice/route.js": {
+      "maxDuration": 30
+    },
+    "app/api/image/route.js": {
+      "maxDuration": 30
+    }
+  }
+}
